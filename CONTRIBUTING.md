@@ -8,7 +8,7 @@ Thank you for your interest in contributing! This document provides guidelines f
 
 If you encounter a problem:
 
-1. Check if the issue already exists in the [Issues](https://github.com/ashleytech/moltbot_proxy/issues) section
+1. Check if the issue already exists in the [Issues](https://github.com/ashleytechhk/moltbolt_proxy/issues) section
 2. If not, create a new issue with:
    - Clear title describing the problem
    - Your operating system (macOS/Linux/Windows)
@@ -32,7 +32,7 @@ For feature requests:
 
 1. **Fork the repository**
    ```bash
-   git clone https://github.com/ashleytech/moltbot_proxy.git
+   git clone https://github.com/ashleytechhk/moltbolt_proxy.git
    cd moltbot_proxy
    ```
 

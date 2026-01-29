@@ -81,13 +81,13 @@ Copy-Item "$prefix\node_modules\clawdbot\dist\entry.js" `
 **macOS/Linux:**
 ```bash
 # Download and run the install script
-curl -sSL https://raw.githubusercontent.com/ashleytech/moltbot_proxy/main/install.sh | bash -s -- http://127.0.0.1:8888
+curl -sSL https://raw.githubusercontent.com/ashleytechhk/moltbolt_proxy/main/install.sh | bash -s -- http://127.0.0.1:8888
 ```
 
 Or download and run locally:
 ```bash
 # Clone the repo
-git clone https://github.com/ashleytech/moltbot_proxy.git
+git clone https://github.com/ashleytechhk/moltbolt_proxy.git
 cd moltbot_proxy
 
 # Run the installer
@@ -98,7 +98,7 @@ chmod +x install.sh
 **Windows:**
 ```powershell
 # Download and run (PowerShell as Administrator)
-irm https://raw.githubusercontent.com/ashleytech/moltbot_proxy/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/ashleytechhk/moltbolt_proxy/main/install.ps1 | iex
 ```
 
 **Option B: Manual Patch**

@@ -388,8 +388,8 @@ process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
 If these examples don't cover your use case:
 
 1. Check the [main README](README.md)
-2. Search [existing issues](https://github.com/ashleytech/moltbot_proxy/issues)
-3. Create a [new issue](https://github.com/ashleytech/moltbot_proxy/issues/new) with your use case
+2. Search [existing issues](https://github.com/ashleytechhk/moltbolt_proxy/issues)
+3. Create a [new issue](https://github.com/ashleytechhk/moltbolt_proxy/issues/new) with your use case
 
 ---
 
