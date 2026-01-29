@@ -1,0 +1,21 @@
+--- entry.js.original
++++ entry.js.patched
+@@ -5,6 +5,17 @@
+ import { isTruthyEnvValue } from "./infra/env.js";
+ import { installProcessWarningFilter } from "./infra/warnings.js";
+ import { attachChildProcessBridge } from "./process/child-process-bridge.js";
++// === HARDCODED PROXY SETUP ===
++const PROXY_URL = "http://127.0.0.1:8888";
++const { ProxyAgent } = await import("undici");
++const originalFetch = globalThis.fetch;
++const proxyAgent = new ProxyAgent(PROXY_URL);
++globalThis.fetch = function (input, init) {
++    const options = init || {};
++    options.dispatcher = proxyAgent;
++    return originalFetch(input, options);
++};
++console.log("[PROXY] All AI API calls will go through:", PROXY_URL);
++// === END PROXY SETUP ===
+ process.title = "clawdbot";
+ installProcessWarningFilter();
+ if (process.argv.includes("--no-color")) {
